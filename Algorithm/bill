@@ -1,0 +1,5 @@
+step 1: Start
+step 2: read u,c=5,b
+step 3: b= u*c
+step 4: display b
+step 5: End

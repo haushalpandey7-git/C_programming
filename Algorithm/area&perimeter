@@ -1,0 +1,6 @@
+step 1: Start
+step 2: Read l,b,a,p
+step 3: a= l*b
+step 4: p= 2*(l+b)
+step 5: Display a,p
+step 6: End

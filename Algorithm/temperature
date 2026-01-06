@@ -1,0 +1,5 @@
+step 1: Start
+Step 2: read celsius(c), fahrenheit(f)
+step 3: f=(c*1.8)+32
+step 4: display f
+step 5: End
